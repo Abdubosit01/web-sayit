@@ -1,0 +1,154 @@
+/* Sarlavha */
+h2 {
+  font-family: "Brush Script MT", cursive;
+  font-size: 60px;
+  font-weight: 100;
+  color: #d8a24a;
+  font-style: italic;
+}
+
+.foot{
+  background-color: rgb(73, 72, 72);
+}
+
+.foot h5{
+  color: white;
+}
+.uch{ 
+  display: flex;
+ align-items: center;
+ justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+.uch h3{
+  color: #d8a24a;
+}
+
+.COMS{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+/* Header */
+.head1 {
+  display: flex;
+  align-items: center;
+  height: 113px;
+  justify-content: space-between; /* chap va o‘ng elementlar orasini to‘g‘ri bo‘sh qoldiradi */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  color: black;
+  background-color: white;
+  padding: 0 100px; /* chap va o‘ngga joy berish */
+  z-index: 1000;
+}
+
+/* Logo qismi */
+.max h1 {
+  font-size: 40px;
+  color: #d8a24a;
+  margin: 0; /* Default margin olib tashlandi */
+}
+
+/* Nav (menyu) */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: flex-end; /* o‘ngga yopishtirish */
+  flex: 1; /* qolgan joyni egallaydi */
+}
+
+/* Linklar */
+.head1 a {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  white-space: nowrap; /* bitta qatorda bo‘lishi uchun */
+}
+
+.head1 a:hover {
+  color: rgb(223, 176, 24);
+}
+
+/* Orta fon rasmi */
+
+
+/* .ortaol - boshqa fon rasmi */
+.ortaol {
+  background-image: url('https://png.pngtree.com/thumb_back/fh260/back_our/20190620/ourmid/pngtree-gourmet-food-pizza-background-template-image_160185.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+margin-top: 118px;
+  height: 201px; /* agar kerak bo‘lsa balandligini o‘zgartiring */
+}
+
+/* Asosiy quti */
+.box {
+  display: flex;
+  width: 80% !important;
+  max-width: 95%;
+  align-items: center;
+  justify-content: space-around;
+  margin: 150px auto 0 auto; /* yuqoridan joy va markazlashtirish */
+  flex-wrap: wrap;
+  gap: 100px;
+}
+
+/* Chap qism */
+.ikkirasm {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* O‘ng qism */
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* Rasm guruhlari */
+.imglar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Iconlar */
+.icon {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Ikki rasm qatori */
+.ic {
+  display: flex;
+  gap: 20px;
+}
+
+/* Qo‘shimcha matn */
+.taxt h3 {
+  font-size: 25px;
+}
+
+/* Oddiy paragraflar */
+p {
+  font-size: 14px;
+  color: #777777;
+}

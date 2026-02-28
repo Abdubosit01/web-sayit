@@ -1,0 +1,255 @@
+.ser{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 100px;
+}
+
+.ser h2{
+    font-size: 65px;
+}
+
+.ser h3{
+    font-size: 25px;
+}
+
+.buyurtma{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+
+
+.shrinli{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.box2{
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 712px;
+    padding-top: 100px;
+    margin-top: 150px;
+    background-image: url('https://thumbs.dreamstime.com/b/black-stone-food-background-cooking-ingredients-top-view-free-space-your-text-black-stone-food-background-cooking-ingredients-164716299.jpg');
+}
+
+.sot{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+   
+}
+
+.sot h2{
+    color: white;
+    font-size: 65px;
+}
+.sot h3{
+    font-size:25px ;
+    color:#C59D5F;
+}
+
+.dc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+ 
+ 
+
+}
+
+
+
+.cards{
+    display: flex;
+  flex-wrap: wrap;
+    color: white;
+    align-items: center;
+    justify-content: space-around;
+
+padding-top: 100px;
+}
+
+.ortada{
+    margin-top: 100px;
+    width: 100%;
+        height: auto;
+}
+.cards h4{
+    font-size: 65px;
+}
+
+
+
+
+.buyurtma {
+    width: 280px;
+    text-align: center;
+  }
+  
+  /* Rasm joyi */
+  .rasmBox {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #f4a742;
+  }
+  
+  .rasmBox img {
+    width: 100%;
+    display: block;
+  }
+
+  .hoverBox button{
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    color: white;
+    background-color: #f4a742;
+  }
+
+  .hoverBox h6{
+    font-size: 15px;
+    color: #f4a742;
+  }
+
+  .hoverBox p{
+    color: white;
+    font-size: 15px;
+  }
+  
+  /* Pastdan chiqadigan joy */
+  .hoverBox {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 60%;
+  
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+  }
+  
+  /* Hover */
+  .rasmBox:hover .hoverBox {
+    transform: translateY(0);
+  }
+  
+  /* Pastdagi text */
+  .buyurtma h3 {
+    margin: 15px 0;
+  }
+  
+
+
+/* Kvadrat rasm konteyneri */
+.rasmBox {
+  width: 280px;
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+
+  background: #fff; /* Oq fon */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Rasm kichik, o‘rtalangan, kesilmay turadi */
+.rasmBox img {
+  width: 70%;         /* rasm kengligi 70% */
+  height: auto;       /* balandligi avtomatik */
+  object-fit: contain; /* rasm kesilmasin */
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Hover qismi, xohlagancha */
+.hoverBox {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 60%;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+}
+
+.rasmBox:hover .hoverBox {
+  transform: translateY(0);
+}
+
+.hoverBox button {
+  width: 100px;
+  height: 40px;
+  background-color: #f4a742;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hoverBox h6 {
+  font-size: 15px;
+  color: #f4a742;
+}
+
+.hoverBox p {
+  color: white;
+  font-size: 15px;
+}
+
+/* Carddagi nom */
+.buyurtma h3 {
+  margin: 15px 0 0 0;
+  font-weight: 700;
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: 20px;
+}
+
+
+
+@media (max-width: 410px) {
+
+.box2{
+    height: auto;
+    padding: 50px 20px;}
+
+    .cards{
+        flex-direction: column;
+        gap: 50px;
+    }
+  .sot{
+    text-align: center;
+  }
+
+}

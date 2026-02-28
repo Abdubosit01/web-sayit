@@ -1,0 +1,243 @@
+.week{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 120px auto 0;
+  text-align: center;
+}
+
+.box3{
+  position: relative;
+}
+
+.pazishn{
+  position: absolute;
+  top: -120px;
+  left: 20px;
+}
+
+/* ================= MENU SECTION ================= */
+
+.box4{
+  max-width: 1200px;
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 80px;
+  position: relative;
+}
+
+/* MENU ITEM */
+.menu{
+  display: flex;
+  align-items: center;
+  padding: 15px 10px;
+  border-radius: 14px;
+  background: #fff;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+/* RASM */
+.menu img{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 16px;
+  transition: 0.4s ease;
+}
+
+/* TEXT BLOK */
+.menu .t{
+  min-width: 230px;
+}
+
+.menu .t b{
+  display: block;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #c8923d;
+  text-transform: uppercase;
+  transition: 0.3s ease;
+}
+
+.menu .t p{
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* CHIZIQ */
+.menu > p{
+  flex: 1;
+  margin: 0 14px;
+  border-bottom: 1px dotted #cfcfcf;
+  height: 1px;
+}
+
+/* NARX */
+.menu > b{
+  font-size: 16px;
+  color: #c8923d;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+/* ================= HOVER EFFECT ================= */
+
+.menu:hover{
+  transform: translateY(-12px) scale(1.05);
+  z-index: 10;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+.menu:hover img{
+  transform: scale(1.1);
+}
+
+.menu:hover .t b,
+.menu:hover > b{
+  color: #ff4d4d;
+}
+
+/* Boshqa kartalarni xiralashtirish */
+.box4:hover .menu{
+  opacity: 0.6;
+}
+
+.box4 .menu:hover{
+  opacity: 1;
+}
+
+/* Dekor rasm */
+.garimdori{
+  position: absolute;
+  top: 450px;
+  left: 90%;
+}
+
+/* ================= BACKGROUND SECTION ================= */
+
+.bacimg{
+  width: 100%;
+  height: 668px;
+  margin-top: 200px;
+  background-size: cover;
+  background-position: center;
+  background-image: url('https://img.freepik.com/free-photo/restaurant-interior_1127-3394.jpg');
+}
+
+.bac{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  text-align: center;
+}
+
+.bac h3{
+  color: white;
+  font-size: 25px;
+}
+
+.bac h2{
+  font-size: 65px;
+}
+
+/* ================= INPUT SECTION ================= */
+
+.input4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: auto;
+}
+
+.input4 input{
+  width: 45%;
+  height: 46px;
+  padding-left: 20px;
+}
+
+.input4 button{
+  width: 117px;
+  height: 46px;
+  background-color: #C59D5F;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+.menu{
+  position: relative;
+  overflow: hidden;
+}
+
+/* Button container */
+.menu-actions{
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.3s ease;
+}
+
+/* Hover bo‘lganda chiqadi */
+.menu:hover .menu-actions{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button style */
+.menu-actions button{
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.info-btn{
+  background: #c8923d;
+}
+
+.order-btn{
+  background: #ff4d4d;
+}
+
+.menu-actions button:hover{
+  transform: scale(1.1);
+}
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 950px) {
+
+  .box4{
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 0 20px;
+  }
+
+  .pazishn,
+  .garimdori{
+    display: none;
+  }
+
+  .bacimg{
+    height: auto;
+  }
+
+}

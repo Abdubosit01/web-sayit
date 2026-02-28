@@ -1,0 +1,91 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BOX ================= */
+.box {
+  width: 100%;              /* 100% width */
+  padding: 80px 20px;
+
+  display: flex;            /* yonma-yon */
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ================= TEXT SIDE ================= */
+.text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* h2 bitta qatorda */
+.text h2 {
+  font-size: 65px;
+  font-weight: 600;
+
+  color: #d8a24a;
+  white-space: nowrap;      /* 🔥 pastga tushmaydi */
+}
+
+/* p 3 qator */
+.text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;    /* 🔥 3 qatordan oshmaydi */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ================= ICON ================= */
+.icon {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ic {
+  display: flex;
+  align-items: center;   /* aic */
+  gap: 10px;
+}
+
+/* ================= IMAGE SIDE ================= */
+.ikkirasm {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ikkirasm img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+
+  .box {
+    flex-direction: column;   /* pastga tushadi */
+    text-align: center;
+  }
+
+  .text h2 {
+    white-space: normal;      /* mobile da sinadi */
+  }
+
+  .ic {
+    justify-content: center;
+  }
+}
